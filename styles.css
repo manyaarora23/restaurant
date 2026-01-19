@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: #050505;
+}
+
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #050505;
+}
+
+
+nav {
+    background: #050505;
+    color: rgb(12, 0, 0);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: rgb(31, 6, 4);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: rgb(235, 37, 37);
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: rgb(244, 14, 14);
+}
+
+.hero {
+    background: rgb(118, 4, 4);
+    color: rgb(94, 39, 39);
+    text-align: center;
+    padding: 100px 20px;
+    background-image: url(bg.jpg);
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    margin: 10px 0 20px;
+}
+
+.btn {
+    background: rgb(3, 3, 3);
+    color: rgb(93, 28, 28);
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.box {
+    background: rgb(148, 6, 6);
+    margin: 10px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.title {
+    text-align: center;
+    margin: 30px 0;
+    font-size: 28px;
+    color: white;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.card {
+    background: rgb(171, 4, 4);
+    width: 200px;
+    margin: 15px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.about {
+    text-align: center;
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+    color: white;
+}
+
+
+.form {
+    width: 300px;
+    margin: auto;
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+.form button {
+    width: 100%;
+    background: rgb(147, 4, 4);
+    color: rgb(7, 7, 7);
+    border: none;
+    padding: 10px;
+}
+
+footer {
+    margin-top: auto;
+    background: #820404;
+    color: rgb(10, 10, 10);
+    text-align: center;
+    padding: 10px;
+}
